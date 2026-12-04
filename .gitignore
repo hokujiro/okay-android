@@ -1,0 +1,19 @@
+# OSX
+.DS_Store
+
+# Android/IntelliJ
+build/
+.idea
+.gradle
+.kotlin
+local.properties
+*.iml
+*.hprof
+.cxx/
+
+# Signing and release artifacts: the upload key lives in ~/.config/okay, never here.
+*.jks
+*.keystore
+keystore.properties
+*.aab
+*.apk

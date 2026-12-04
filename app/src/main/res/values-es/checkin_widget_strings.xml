@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="checkin_widget_rules_description">Tus hojas de reglas</string>
+    <string name="checkin_widget_routines_description">Las rutinas de hoy</string>
+    <string name="checkin_widget_todos_description">Las tareas de hoy, y apuntar una para hoy</string>
+    <string name="checkin_widget_quick_add_description">Apuntar una tarea sin abrir la app</string>
+    <string name="checkin_widget_todo_list_description">Lo que tienes en To-do, para ir tachándolo</string>
+    <string name="checkin_widget_label_rules">okay · Reglas</string>
+    <string name="checkin_widget_label_routines">okay · Rutinas</string>
+    <string name="checkin_widget_label_todos">okay · Hoy</string>
+    <string name="checkin_widget_label_quick_add">okay · Nueva tarea</string>
+    <string name="checkin_widget_label_todo_list">okay · To-do</string>
+
+    <string name="okay_widget_today">Hoy</string>
+    <string name="okay_widget_empty_today">Nada para hoy.</string>
+    <string name="okay_widget_empty_routines">Hoy no toca ninguna rutina.</string>
+    <string name="okay_widget_empty_rules">No hay hojas de reglas todavía.</string>
+    <string name="okay_widget_empty_todo">Nada en To-do.</string>
+    <string name="okay_widget_more">+%1$d más</string>
+    <string name="okay_widget_complete">Terminar</string>
+    <string name="okay_widget_new_task">Nueva tarea</string>
+    <string name="okay_widget_new_task_today">Nueva tarea para hoy</string>
+    <string name="okay_widget_new_task_in">Nueva tarea en %1$s</string>
+    <string name="okay_widget_dictate">Dictar</string>
+    <string name="okay_widget_dictate_task">Dictar tarea</string>
+
+    <string name="okay_widget_title_hint">¿Qué hay que hacer?</string>
+    <string name="okay_widget_cancel">Cancelar</string>
+    <string name="okay_widget_add">Añadir</string>
+    <string name="okay_widget_all_board">Todos</string>
+    <string name="okay_widget_day_format">%1$tA %1$te de %1$tB</string>
+    <string name="okay_widget_added">Añadida: %1$s</string>
+    <string name="okay_widget_added_to">Añadida a %1$s: %2$s</string>
+    <string name="okay_widget_added_today">Añadida para hoy: %1$s</string>
+    <string name="okay_widget_added_to_today">Añadida a %1$s para hoy: %2$s</string>
+    <string name="okay_widget_save_failed">No se pudo guardar la tarea.</string>
+    <string name="okay_widget_no_speech">Este móvil no tiene reconocimiento de voz.</string>
+    <string name="okay_widget_not_understood">No te he entendido.</string>
+    <string name="okay_widget_complete_failed">No se pudo terminar la tarea.</string>
+    <string name="okay_widget_done">Hecha: %1$s</string>
+</resources>

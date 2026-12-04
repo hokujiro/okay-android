@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Checkin" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/checkin_bg</item>
+        <item name="android:statusBarColor">@color/checkin_bg</item>
+        <item name="android:navigationBarColor">@color/checkin_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Theme.Checkin.Launcher" parent="Theme.Checkin" />
+</resources>

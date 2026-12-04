@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Prefixed `Checkin` throughout. These resources are merged into the app's
+  own at build time, so an unqualified name like `Row` would be one
+  collision away from silently restyling something else.
+-->
+<resources>
+    <style name="CheckinWidgetRow">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#E8E8EA</item>
+        <item name="android:visibility">gone</item>
+    </style>
+
+    <!-- DictateTaskActivity draws nothing: it exists to launch the
+         system's speech dialog over whatever is already on screen, so it
+         must not dim, animate or paint a background of its own. -->
+    <style name="CheckinWidgetTransparent" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+
+    <!-- QuickAddTaskActivity: a full-screen window that is see-through
+         everywhere except the card it draws itself (the dim behind the
+         card is part of its layout). Not a floating dialog: Android 12+
+         paints the app's splash screen before any opaque or floating
+         window that starts a task, so the box seemed to "open the app"
+         first. A translucent full-screen window gets no splash at all —
+         the same reason DictateTaskActivity never showed one. -->
+    <style name="CheckinQuickAdd" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowDisablePreview">true</item>
+        <!-- ColorOS doesn't keep the home screen drawn under a translucent
+             window from another task, which left the box over flat white.
+             The wallpaper, at least, is what was there. -->
+        <item name="android:windowShowWallpaper">true</item>
+        <!-- No opening animation: the launcher's own one grows a blank
+             window out of the widget first, which is the white/grey flash
+             before the box. The box fades itself in instead. -->
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:colorAccent">#F2F2F4</item>
+    </style>
+
+    <style name="CheckinWidgetChip">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginEnd">4dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:background">@drawable/checkin_widget_chip</item>
+        <item name="android:visibility">gone</item>
+    </style>
+</resources>

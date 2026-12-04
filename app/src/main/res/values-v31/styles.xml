@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Checkin.Launcher" parent="Theme.Checkin">
+        <item name="android:windowSplashScreenBackground">@color/checkin_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/okay_starting_icon</item>
+    </style>
+</resources>

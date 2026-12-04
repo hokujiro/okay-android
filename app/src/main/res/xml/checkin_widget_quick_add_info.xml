@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One row: the smallest thing on a home screen that still reads as a
+     button. Widens if you want it to, never grows a second row. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minResizeWidth="110dp"
+    android:minHeight="40dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="1"
+    android:resizeMode="horizontal"
+    android:widgetCategory="home_screen"
+    android:description="@string/checkin_widget_quick_add_description"
+    android:initialLayout="@layout/checkin_widget_quick_add"
+    android:updatePeriodMillis="0" />

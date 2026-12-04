@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Taller than the other two by a row: this one carries the project
+     buttons under the list. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="250dp"
+    android:minHeight="150dp"
+    android:targetCellWidth="4"
+    android:targetCellHeight="3"
+    android:resizeMode="horizontal|vertical"
+    android:widgetCategory="home_screen"
+    android:description="@string/checkin_widget_todos_description"
+    android:initialLayout="@layout/checkin_widget_todos"
+    android:updatePeriodMillis="0" />

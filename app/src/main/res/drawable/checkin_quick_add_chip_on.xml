@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The chosen project in the floating box: inverted, like the app's
+     selected chips. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#F2F2F4" />
+    <corners android:radius="14dp" />
+</shape>

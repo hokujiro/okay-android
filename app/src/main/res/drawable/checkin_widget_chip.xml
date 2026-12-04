@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A project button in the task widget's bottom row. Tinted per project
+     at draw time (setInt / setColorFilter), so the shape here is only the
+     pill. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#2A2A2E" />
+    <corners android:radius="14dp" />
+</shape>

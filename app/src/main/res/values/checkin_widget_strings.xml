@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English is the default; Spanish lives in values-es. Widgets follow the
+     device language, not the language picked inside the app. -->
+<resources>
+    <!-- Shown in the launcher's widget picker. -->
+    <string name="checkin_widget_rules_description">Your rule sheets</string>
+    <string name="checkin_widget_routines_description">Today\'s routines</string>
+    <string name="checkin_widget_todos_description">Today\'s tasks, and jot one down for today</string>
+    <string name="checkin_widget_quick_add_description">Jot down a task without opening the app</string>
+    <string name="checkin_widget_todo_list_description">What you have in To-do, to tick off</string>
+    <string name="checkin_widget_label_rules">okay · Rules</string>
+    <string name="checkin_widget_label_routines">okay · Routines</string>
+    <string name="checkin_widget_label_todos">okay · Today</string>
+    <string name="checkin_widget_label_quick_add">okay · New task</string>
+    <string name="checkin_widget_label_todo_list">okay · To-do</string>
+
+    <!-- On the widgets themselves. -->
+    <string name="okay_widget_today">Today</string>
+    <string name="okay_widget_todo_title" translatable="false">To-do</string>
+    <string name="okay_widget_empty_today">Nothing for today.</string>
+    <string name="okay_widget_empty_routines">No routine today.</string>
+    <string name="okay_widget_empty_rules">No rule sheets yet.</string>
+    <string name="okay_widget_empty_todo">Nothing in To-do.</string>
+    <string name="okay_widget_more">+%1$d more</string>
+    <string name="okay_widget_complete">Complete</string>
+    <string name="okay_widget_new_task">New task</string>
+    <string name="okay_widget_new_task_today">New task for today</string>
+    <string name="okay_widget_new_task_in">New task in %1$s</string>
+    <string name="okay_widget_dictate">Dictate</string>
+    <string name="okay_widget_dictate_task">Dictate task</string>
+
+    <!-- The quick-add box and dictation. -->
+    <string name="okay_widget_title_hint">What needs doing?</string>
+    <string name="okay_widget_cancel">Cancel</string>
+    <string name="okay_widget_add">Add</string>
+    <string name="okay_widget_all_board">All</string>
+    <string name="okay_widget_day_format">%1$tA, %1$tB %1$te</string>
+    <string name="okay_widget_added">Added: %1$s</string>
+    <string name="okay_widget_added_to">Added to %1$s: %2$s</string>
+    <string name="okay_widget_added_today">Added for today: %1$s</string>
+    <string name="okay_widget_added_to_today">Added to %1$s for today: %2$s</string>
+    <string name="okay_widget_save_failed">Couldn\'t save the task.</string>
+    <string name="okay_widget_no_speech">This phone has no speech recognition.</string>
+    <string name="okay_widget_not_understood">I didn\'t catch that.</string>
+    <string name="okay_widget_complete_failed">Couldn\'t complete the task.</string>
+    <string name="okay_widget_done">Done: %1$s</string>
+</resources>
